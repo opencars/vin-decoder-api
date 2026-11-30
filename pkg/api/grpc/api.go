@@ -21,6 +21,7 @@ type API struct {
 func New(addr string, svc domain.InternalService) *API {
 	opts := []grpc.ServerOption{
 		grpc.ChainUnaryInterceptor(
+			RecoveryInterceptor,
 			RequestLoggingInterceptor,
 		),
 	}

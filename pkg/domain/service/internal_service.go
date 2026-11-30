@@ -59,7 +59,7 @@ func (s *InternalService) Decode(ctx context.Context, c *command.DecodeVINIntern
 			},
 		}
 
-		if result.Vehicle != nil {
+		if country != nil {
 			result.Vehicle.Country = country.Name
 			result.Vehicle.CountryUA = country.NameUA
 		}

@@ -45,7 +45,7 @@ func (s *CustomerService) DecodeVIN(ctx context.Context, c *command.DecodeVIN) (
 		},
 	}
 
-	if result.Vehicle != nil {
+	if country != nil {
 		result.Vehicle.Country = country.Name
 		result.Vehicle.CountryUA = country.NameUA
 	}
