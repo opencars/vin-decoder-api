@@ -10,7 +10,7 @@ var IsVIN = regexp.MustCompile(`^[A-HJ-NPR-Z0-9]{17}$`)
 type Result struct {
 	VIN     *VIN            `json:"vin,omitempty"`
 	Vehicle *Vehicle        `json:"vehicle,omitempty"`
-	Error   *ProcesingError `json:"error,,omitempty"`
+	Error   *ProcesingError `json:"error,omitempty"`
 }
 
 type ProcesingError struct {
