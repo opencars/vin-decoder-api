@@ -43,7 +43,7 @@ func (a *API) Run(ctx context.Context) error {
 	if err != nil {
 		return err
 	}
-	defer listener.Close()
+	defer func() { _ = listener.Close() }()
 
 	vin_decoding.RegisterServiceServer(a.s, &vinDecodingHandler{api: a})
 
